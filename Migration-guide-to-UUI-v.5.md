@@ -15,26 +15,28 @@ For many cases of breaking changes, you can find suitable replacements from the 
 **Loveship skin changes:**
 
 * [Button]: 
-  * removed `lineHeight`, `fontSize` props;
+  * Removed `lineHeight`, `fontSize` props;
   * Removed following `color` prop values:  'carbon', 'cobalt', 'lavanda', 'fuchsia', 'night50', 'night100', 'night200', 'night300', 'night400', 'night700', 'night800', 'night900'.
   * Added new 'gray' color value, which equals previous 'night600' value;
   * Colors 'night500' | 'night600' marked as deprecated and will be removed in future releases, use 'gray' color instead.
 * [Badge]: 
-  * removed deprecated 'carbon' color;
-  * removed `lineHeight`, `fontSize` props.
+  * Removed deprecated 'carbon' color;
+  * Removed `lineHeight`, `fontSize` props.
 * [Blocker]: removed `color` prop, 'sky' spinner color is used by default.
 * [Checkbox]: removed prop `color`, 'blue' value is used by default.
 * [DatePicker]: removed `suffix` & `prefix` props. Use `ControlGroup` component to create an input with prefix or suffix.
 * [FlexRow]: 'borderBottom' prop type changed to `boolean`, 'night400' color is used for border by default.
-* [IconButton]: removed deprecated 'carbon' color, default color changed to 'night600'.
+* [IconButton]: 
+  * Removed deprecated 'carbon' color, default color changed to 'night600';
+  * Colors 'night200', 'night300', 'night400' marked as deprecated and will be removed in future releases.
 * [IconContainer]: prop `color` is deprecated and will be removed in future releases. Please make icon color configuration by yourself, e.g. via `cx` or `style` prop.
 * [LabeledInput]: removed 'color' prop, 'night800' is used by default
 * [LinkButton]: 
-  * removed deprecated color 'carbon';
-  * removed `lineHeight`,`font`, `fontSize` props.
+  * Removed deprecated color 'carbon';
+  * Removed `lineHeight`,`font`, `fontSize` props.
 * [ModalBlocker]: removed `blockerShadow` prop, 'dark' value is used by default;
 * [ModalHeader]: 
-  * removed `background` prop;
+  * Removed `background` prop;
   * `borderBottom` prop type changed to `boolean`, 'night400' color is used for border by default.
 * [NotificationCard]: removed colors `'carbon' | 'cobalt' | 'lavanda' | 'fuchsia' | 'white' | 'night50' | 'night100' | 'night200' | 'night300' | 'night400' | 'night500' | 'night700' | 'night800' | 'night900'`.
 * [PageButton]: removed, use Button instead
@@ -50,12 +52,12 @@ For many cases of breaking changes, you can find suitable replacements from the 
 * [Text]: removed colors `'carbon' | 'cobalt' | 'lavanda' | 'fuchsia' | 'night100' | 'night200'`.
 * [TextArea]: removed `fontSize`, `lineHeight` props.
 * [TextInput]: 
-  * removed `fontSize`, `lineHeight` props;
-  * removed `suffix` & `prefix` props. Use `ControlGroup` component to create an input with prefix or suffix.
+  * Removed `fontSize`, `lineHeight` props;
+  * Removed `suffix` & `prefix` props. Use `ControlGroup` component to create an input with prefix or suffix.
 * [TextPlaceholder]: removed `color` prop, 'night400' color is used by default.
 * [Tooltip]: changed type of prop `color` to `'white' | 'fire' | 'gray' | 'night900'`, color 'night900' is deprecated & will be removed in the future releases use 'gray' instead.
 * [RangeSlider]: removed `color` prop, 'sky' color is used by default.
-* removed components: `AvatarRow, ColumnPickerFilter, Carousel`.
+* Removed components: `AvatarRow, ColumnPickerFilter, Carousel`.
 
 **Promo skin changes**
 
@@ -64,8 +66,8 @@ For many cases of breaking changes, you can find suitable replacements from the 
 * [IconButton]: default color changed to 'gray60'.
 * [LabeledInput]: removed `color` prop, 'gray80' is used by default
 * [LinkButton]: 
-  * removed `font`, `fontSize`, `lineHeight` props;
-  * add new colors `'gray10' | 'gray60'`.
+  * Removed `font`, `fontSize`, `lineHeight` props;
+  * Added new colors `'gray10' | 'gray60'`.
 * [ModalBlocker]: removed deprecated prop `blockerShadow`, 'dark' value is used by default;
 * [PickerInput]: removed deprecated props `suffix`, `prefix`. Use `ControlGroup` component to create an input with prefix or suffix.
 * [Text]: added new colors `'blue' | 'green' | 'amber' | 'red' | 'white' | 'gray50'`.
