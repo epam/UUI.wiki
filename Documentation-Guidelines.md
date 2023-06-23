@@ -40,3 +40,135 @@ We recommend following the rules below:
 
 
 # API design and documentation guidelines
+
+General rules:
+1. We prioritize careful consideration when naming props and API, as changing them later can be difficult and result in breaking changes. Therefore, it is essential to think twice when choosing names.
+2. JSDoc documentation of new API and prop should be added immediately.
+3. In general, we adhere to the rules outlined below.
+
+## Guidelines for different type of prop
+Below we provide documentation patterns and description for various type of props. 
+
+Please note, that patterns based on general cases, you can add more specific information and details if needed.
+
+### Callbacks
+* Event handlers – onClick, onFocus. Start with ‘on’.
+
+* Render callbacks – renderItem. Start with ‘render’.
+
+* Pure function callbacks – getName, getRowOptions.
+
+
+**Event handlers**
+
+Event handler is a function that is executed in response to a specific event occurring. It is typically used to define the behavior or actions to be performed when the event is triggered. 
+
+Event handlers props should tart with 'on'. Often receive 'event' as a param.
+
+API documentation pattern:
+
+```
+/** Called when [event description]. */
+```
+
+Examples:
+
+```
+/** Called when component is clicked */
+onClick?(e?: MouseEventHandler<T>): void;
+```
+
+```
+/** Called when value needs to be changed (usually due to user interaction) */
+onValueChange(newValue: T): void;
+```
+
+```
+/** Called when accept icon is clicked 
+If provided, enables accept (check) icon.
+*/
+onAccept?(): void;
+```
+
+**Render Callbacks**
+
+Render callback props accept a function that renders a component part. These props should start with ‘render.’
+Function should return `React.ReactNode`.
+
+API documentation pattern:
+```
+/** Render callback for [description of which part will be rendered]. 
+
+[optional additional info - use cases, details]
+
+[if component renders something by default]
+If omitted, [component name or description of what will be rendered] will be rendered.
+
+[if nothing is rendered by default]
+If omitted, no [component part] will be rendered.
+*/
+```
+
+Examples: 
+```
+/** 
+Render Callback for each picker row.
+Can be used to add subtitles, avatars, etc. [link to example]
+If omitted, DataTableRow will be rendered.
+*/
+renderRow?: (props: DataRowProps<TItem, TId>) => ReactNode;
+```
+
+```
+/** 
+Render Callback for the footer below the calendar. 
+By default, no footer will be rendered.
+*/
+renderFooter?(): ReactNode;
+```
+
+**Pure function callbacks**
+
+These props usually start with ‘get’ or ‘is’ and are expected to return some value.
+
+Examples: `getId`, `getParentId`, `getName`, `getRowOptions`, `isFoldedByDefault`.
+These props access a function to get or compute some based on some parameters. 
+
+These functions are expected to be pure:
+
+* The function's return value on the function call should only depend on the input function arguments.
+* It should not modify any non-local state. It means the function should not manipulate anything other than the data stored in the local variables declared within it.
+* The function should not have any side effects, such as reassigning non-local variables, mutating the state of any part of code that is not inside the function or calling any non-pure functions inside it.
+
+API documentation pattern:
+
+```
+/**
+A pure function that gets [something] from [something].
+*/
+```
+
+Examples:
+
+```
+/** A pure function that gets entity name from entity object.
+ Default: (item) => item.name. 
+*/
+getName?: (item: TItem) => string;
+```
+
+```
+/** A pure function that gets options for each row. 
+Allow to make rows non-selectable, as well as many other tweaks. 
+*/
+getRowOptions?: (item: TItem, index: number) => DataRowOptions<TItem, TId>;
+```
+
+```
+/**
+A pure function that gets the initial folding state of a row.
+Can be used to unfold all or some items at the start.
+If not specified, all rows would be folded.
+*/
+isFoldedByDefault?(item: TItem): boolean;
+```
