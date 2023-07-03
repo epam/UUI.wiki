@@ -172,3 +172,46 @@ If not specified, all rows would be folded.
 */
 isFoldedByDefault?(item: TItem): boolean;
 ```
+
+### Scalars
+Scalar values are simple, primitive data types that represent single values, e.g.: Strings, Numbers, Booleans and etc.
+
+**Booleans**
+These props usually start with ‘is’ and allow you to toggle certain features or apply visual changes to the component based on their values(true/false).
+
+Booleans 
+
+API documentation pattern:
+
+```
+/**
+Pass true to [describe behavior when true].
+(optional, if needed) If false, [describe behavior when false]
+*/
+```
+
+Examples:
+```
+/** Pass true to disable editing, and visually de-emphasize value of the component */
+isDisabled?: boolean;
+
+/** Pass true to disable editing. Unlike isDisabled, keep component's value readable. */
+isReadonly?: boolean;
+
+/** Pass true to mark component as required */
+isRequired?: boolean;
+
+/** When component acts as dropdown, indicate that dropdown is open */
+isOpen?: boolean;
+
+/** Enabled dropdown mode - component can toggle dropdown */
+isDropdown?: boolean;
+
+/** Disallow to clear Picker value (cross icon) */
+disableClear?: boolean;
+
+/** Allow resizing mechanism for table columns */
+allowColumnsResizing?: boolean;
+
+
+```
