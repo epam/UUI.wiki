@@ -46,6 +46,13 @@ General rules:
 2. JSDoc documentation of new API and prop should be added immediately.
 3. In general, we adhere to the rules outlined below.
 
+## Code docs - checklist
+
+[] Default behavior described. E.g. 'By default, ...'
+[] Provide example on when this property can be useful, if it's not 100% clear. E.g. ```Can be used to add subtitles, avatars, etc. [link to example]```
+[] Is there are good documentation to put link to? Either at UUI site, or some external. E.g. ```Flexbox flex-grow property [Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-grow)```
+[] Is there are some non-obvious behavior, like special values, or relation to other props? E.g. 
+
 ## Guidelines for different type of prop
 Below we provide documentation patterns and description for various type of props. 
 
@@ -144,7 +151,12 @@ API documentation pattern:
 
 ```
 /**
-A pure function that gets [something] from [something].
+A pure function that gets [something] [from|for|given|of] [something].
+
+[Additional info - use cases, detals]
+
+[If there's a default behavior:]
+If not specified, [...]
 */
 ```
 
