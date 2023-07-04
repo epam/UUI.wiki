@@ -110,7 +110,7 @@ If omitted, no [component part] will be rendered.
 ```
 
 Examples: 
-```typescript
+```TypeScript
 /** 
 Render Callback for each picker row.
 Can be used to add subtitles, avatars, etc. [link to example]
