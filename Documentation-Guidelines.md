@@ -1,4 +1,7 @@
-# General Documentation Guidelines
+## Documentation Guidelines
+The Documentation Guidelines outline important rules and recommendations for creating clear and concise technical documentation. These guidelines should be followed when writing documentation for our website, JSDocs, and any other text intended for our users.
+
+## General Documentation Guidelines
 
 We recommend following the rules below:
 
@@ -43,8 +46,8 @@ General rules:
 3. In general, we adhere to the rules outlined below.
 
 ## Code docs - checklist
-
-* Default behavior described. E.g. 'By default, ...'
+* Added general description by patterns bellow.
+* Default behavior described. E.g. 'If ommitted, ...'
 * Provide example on when this property can be useful, if it's not 100% clear. E.g. ```Can be used to add subtitles, avatars, etc. [link to example]```
 * Is there are good documentation to put link to? Either at UUI site, or some external. E.g. ```Flexbox flex-grow property [Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-grow)```
 * Is there are some non-obvious behavior, like special values, or relation to other props? E.g. 
@@ -55,18 +58,18 @@ Below we provide documentation patterns and description for various type of prop
 Please note, that patterns based on general cases, you can add more specific information and details if needed.
 
 ### Callbacks
-* Event handlers – onClick, onFocus. Start with ‘on’.
+* Event handlers – `onClick`, `onFocus`. Start with ‘on’.
 
-* Render callbacks – renderItem. Start with ‘render’.
+* Render callbacks – `renderItem`, `renderFooter`. Start with ‘render’.
 
-* Pure function callbacks – getName, getRowOptions.
+* Pure function callbacks – `getName`, `getRowOptions`. Starts from 'get' or 'is'.
 
 
 **Event handlers**
 
 Event handler is a function that is executed in response to a specific event occurring. It is typically used to define the behavior or actions to be performed when the event is triggered. 
 
-Event handlers props should tart with 'on'. Often receive 'event' as a param.
+Event handlers props should tart with 'on'. Often receive 'event' as a param and return `void`.
 
 API documentation pattern:
 
@@ -95,7 +98,7 @@ onAccept?(): void;
 
 **Render Callbacks**
 
-Render callback props accept a function that renders a component part. These props should start with ‘render.’
+Render callback props accept a function that renders a component part. These props should start with 'render'.
 Function should return `React.ReactNode`.
 
 API documentation pattern:
@@ -125,7 +128,7 @@ renderRow?: (props: DataRowProps<TItem, TId>) => ReactNode;
 ```javascript
 /** 
 Render Callback for the footer below the calendar. 
-By default, no footer will be rendered.
+By omitted, no footer will be rendered.
 */
 renderFooter?(): ReactNode;
 ```
@@ -194,7 +197,7 @@ API documentation pattern:
 ```
 /**
 Pass true to [describe behavior when true].
-(optional, if needed) If false, [describe behavior when false]
+[If not clear:] If false, [describe behavior when false]
 */
 ```
 
@@ -209,17 +212,9 @@ isReadonly?: boolean;
 /** Pass true to mark component as required */
 isRequired?: boolean;
 
-/** When component acts as dropdown, indicate that dropdown is open */
+/** Pass true to indicate that dropdown is open, in case when component acts as dropdown. */
 isOpen?: boolean;
 
-/** Enabled dropdown mode - component can toggle dropdown */
+/** Pass true to enabled dropdown mode - component can toggle dropdown */
 isDropdown?: boolean;
-
-/** Disallow to clear Picker value (cross icon) */
-disableClear?: boolean;
-
-/** Allow resizing mechanism for table columns */
-allowColumnsResizing?: boolean;
-
-
 ```
