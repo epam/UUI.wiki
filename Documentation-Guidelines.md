@@ -1,4 +1,3 @@
-## Documentation Guidelines
 The Documentation Guidelines outline important rules and recommendations for creating clear and concise technical documentation. These guidelines should be followed when writing documentation for our website, JSDocs, and any other text intended for our users.
 
 ## General Documentation Guidelines
@@ -38,19 +37,11 @@ We recommend following the rules below:
     MS Style Guide(https://learn.microsoft.com/en-us/style-guide/welcome/)
 
 
-# API design and documentation guidelines
+## API design and documentation guidelines
 
 General rules:
 1. We prioritize careful consideration when naming props and API, as changing them later can be difficult and result in breaking changes. Therefore, it is essential to think twice when choosing names.
 2. JSDoc documentation of new API and prop should be added immediately.
-3. In general, we adhere to the rules outlined below.
-
-## Code docs - checklist
-* Added general description by patterns bellow.
-* Default behavior described. E.g. 'If ommitted, ...'
-* Provide example on when this property can be useful, if it's not 100% clear. E.g. ```Can be used to add subtitles, avatars, etc. [link to example]```
-* Is there are good documentation to put link to? Either at UUI site, or some external. E.g. ```Flexbox flex-grow property [Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-grow)```
-* Is there are some non-obvious behavior, like special values, or relation to other props? E.g. 
 
 ## Guidelines for different type of prop
 Below we provide documentation patterns and description for various type of props. 
@@ -197,7 +188,7 @@ API documentation pattern:
 ```
 /**
 Pass true to [describe behavior when true].
-[If not clear:] If false, [describe behavior when false]
+[If not 100% clear:] If false, [describe behavior when false]
 */
 ```
 
@@ -218,3 +209,10 @@ isOpen?: boolean;
 /** Pass true to enabled dropdown mode - component can toggle dropdown */
 isDropdown?: boolean;
 ```
+
+## Code docs - checklist
+* Added general description by patterns bellow.
+* Default behavior described. E.g. 'If ommitted, ...'
+* Provide example on when this property can be useful, if it's not 100% clear. E.g. ```Can be used to add subtitles, avatars, etc. [link to example]```
+* Is there are good documentation to put link to? Either at UUI site, or some external. E.g. ```Flexbox flex-grow property [Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-grow)```
+* Is there are some non-obvious behavior, like special values, or relation to other props? E.g. 
