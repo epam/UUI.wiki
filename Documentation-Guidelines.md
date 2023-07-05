@@ -34,10 +34,6 @@ We recommend following the rules below:
 
     MS Style Guide(https://learn.microsoft.com/en-us/style-guide/welcome/)
 
-5.  Carefully choose a name for a new Property since further renaming might be difficult.
-
-6.  Do not forget to add a description to Code Doc for all the newly created Properties.
-
 
 # API design and documentation guidelines
 
@@ -81,6 +77,7 @@ API documentation pattern:
 Examples:
 
 ```
+javascript
 /** Called when component is clicked */
 onClick?(e?: MouseEventHandler<T>): void;
 ```
