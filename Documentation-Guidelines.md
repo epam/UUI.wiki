@@ -81,12 +81,12 @@ Examples:
 onClick?(e?: MouseEventHandler<T>): void;
 ```
 
-```
+```javascript
 /** Called when value needs to be changed (usually due to user interaction) */
 onValueChange(newValue: T): void;
 ```
 
-```
+```javascript
 /** Called when accept icon is clicked 
 If provided, enables accept (check) icon.
 */
@@ -113,7 +113,7 @@ If omitted, no [component part] will be rendered.
 ```
 
 Examples: 
-```TypeScript
+```javascript
 /** 
 Render Callback for each picker row.
 Can be used to add subtitles, avatars, etc. [link to example]
@@ -122,7 +122,7 @@ If omitted, DataTableRow will be rendered.
 renderRow?: (props: DataRowProps<TItem, TId>) => ReactNode;
 ```
 
-```
+```javascript
 /** 
 Render Callback for the footer below the calendar. 
 By default, no footer will be rendered.
@@ -158,21 +158,21 @@ If not specified, [...]
 
 Examples:
 
-```
+```javascript
 /** A pure function that gets entity name from entity object.
  Default: (item) => item.name. 
 */
 getName?: (item: TItem) => string;
 ```
 
-```
+```javascript
 /** A pure function that gets options for each row. 
 Allow to make rows non-selectable, as well as many other tweaks. 
 */
 getRowOptions?: (item: TItem, index: number) => DataRowOptions<TItem, TId>;
 ```
 
-```
+```javascript
 /**
 A pure function that gets the initial folding state of a row.
 Can be used to unfold all or some items at the start.
@@ -199,7 +199,7 @@ Pass true to [describe behavior when true].
 ```
 
 Examples:
-```
+```javascript
 /** Pass true to disable editing, and visually de-emphasize value of the component */
 isDisabled?: boolean;
 
