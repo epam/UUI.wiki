@@ -70,14 +70,13 @@ Event handlers props should tart with 'on'. Often receive 'event' as a param.
 
 API documentation pattern:
 
-```typescript
+```
 /** Called when [event description]. */
 ```
 
 Examples:
 
-```
-javascript
+```javascript
 /** Called when component is clicked */
 onClick?(e?: MouseEventHandler<T>): void;
 ```
