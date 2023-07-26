@@ -143,7 +143,7 @@ API documentation pattern:
 /**
 A pure function that gets [something] [from|for|given|of] [something].
 
-[Additional info - use cases, detals]
+[Additional info - use cases, details]
 
 [If there's a default behavior:]
 If omitted, [default behavior]
@@ -170,7 +170,7 @@ getRowOptions?: (item: TItem, index: number) => DataRowOptions<TItem, TId>;
 /**
 A pure function that gets the initial folding state of a row.
 Can be used to unfold all or some items at the start.
-If not specified, all rows would be folded.
+If omitted, all rows would be folded.
 */
 isFoldedByDefault?(item: TItem): boolean;
 ```
