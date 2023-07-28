@@ -179,6 +179,7 @@ isFoldedByDefault?(item: TItem): boolean;
 Scalar values are simple, primitive data types that represent single values, e.g.: Strings, Numbers, Booleans and etc.
 
 **Booleans**
+
 These props usually start with ‘is’ and allow you to toggle certain features or apply visual changes to the component based on their values(true/false).
 
 Booleans 
@@ -189,6 +190,8 @@ API documentation pattern:
 /**
 Pass true to [describe behavior when true].
 [If not 100% clear:] If false, [describe behavior when false]
+
+If omitted, [default behavior]
 */
 ```
 
