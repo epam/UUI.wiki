@@ -195,6 +195,11 @@ If omitted, [default behavior]
 */
 ```
 
+Or, in cases when prop not defined by user, but calculated by us and indicate something:
+```
+/** Indicates [describe what indicate] */
+```
+
 Examples:
 ```javascript
 /** Pass true to disable editing, and visually de-emphasize value of the component */
@@ -209,8 +214,11 @@ isRequired?: boolean;
 /** Pass true to indicate that dropdown is open, in case when component acts as dropdown. */
 isOpen?: boolean;
 
-/** Pass true to enabled dropdown mode - component can toggle dropdown */
+/** Indicated that component act as dropdown */
 isDropdown?: boolean;
+
+/** Indicates that dropdown is open */
+isOpen?: boolean;
 ```
 
 ## Code docs - checklist
