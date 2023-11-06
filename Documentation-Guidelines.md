@@ -195,7 +195,7 @@ If omitted, [default behavior]
 */
 ```
 
-Or, in cases when prop not defined by user, but calculated by us and indicate something:
+In cases, when prop not defined by user, but calculated by us and indicate something:
 ```
 /** Indicates [describe what indicate] */
 ```
