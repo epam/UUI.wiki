@@ -119,7 +119,7 @@ renderRow?: (props: DataRowProps<TItem, TId>) => ReactNode;
 ```javascript
 /** 
 Render Callback for the footer below the calendar. 
-By omitted, no footer will be rendered.
+If omitted, no footer will be rendered.
 */
 renderFooter?(): ReactNode;
 ```
