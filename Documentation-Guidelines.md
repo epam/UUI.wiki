@@ -82,8 +82,8 @@ onValueChange(newValue: T): void;
 
 ```javascript
 /** Called when accept icon is clicked 
-If provided, enables accept (check) icon.
-*/
+ * If provided, enables accept (check) icon.
+ */
 onAccept?(): void;
 ```
 
@@ -95,32 +95,32 @@ Function should return `React.ReactNode`.
 API documentation pattern:
 ```
 /** Render callback for [description of which part will be rendered]. 
-
-[optional additional info - use cases, details]
-
-[if component renders something by default]
-If omitted, [component name or description of what will be rendered] will be rendered.
-
-[if nothing is rendered by default]
-If omitted, no [component part] will be rendered.
-*/
+ * 
+ * [optional additional info - use cases, details]
+ * 
+ * [if component renders something by default]
+ * If omitted, [component name or description of what will be rendered] will be rendered.
+ * 
+ * [if nothing is rendered by default]
+ * If omitted, no [component part] will be rendered.
+ */
 ```
 
 Examples: 
 ```javascript
 /** 
-Render Callback for each picker row.
-Can be used to add subtitles, avatars, etc. [link to example]
-If omitted, DataTableRow will be rendered.
+ * Render Callback for each picker row.
+ * Can be used to add subtitles, avatars, etc. [link to example]
+ * If omitted, DataTableRow will be rendered.
 */
 renderRow?: (props: DataRowProps<TItem, TId>) => ReactNode;
 ```
 
 ```javascript
 /** 
-Render Callback for the footer below the calendar. 
-If omitted, no footer will be rendered.
-*/
+ * Render Callback for the footer below the calendar. 
+ * If omitted, no footer will be rendered.
+ */
 renderFooter?(): ReactNode;
 ```
 
@@ -141,37 +141,37 @@ API documentation pattern:
 
 ```
 /**
-A pure function that gets [something] [from|for|given|of] [something].
-
-[Additional info - use cases, details]
-
-[If there's a default behavior:]
-If omitted, [default behavior]
-*/
+ * A pure function that gets [something] [from|for|given|of] [something].
+ * 
+ * [Additional info - use cases, details]
+ * 
+ * [If there's a default behavior:]
+ * If omitted, [default behavior]
+ */
 ```
 
 Examples:
 
 ```javascript
 /** A pure function that gets entity name from entity object.
- Default: (item) => item.name. 
-*/
+ *  Default: (item) => item.name. 
+ */
 getName?: (item: TItem) => string;
 ```
 
 ```javascript
 /** A pure function that gets options for each row. 
-Allow to make rows non-selectable, as well as many other tweaks. 
-*/
+ * Allow to make rows non-selectable, as well as many other tweaks. 
+ */
 getRowOptions?: (item: TItem, index: number) => DataRowOptions<TItem, TId>;
 ```
 
 ```javascript
 /**
-A pure function that gets the initial folding state of a row.
-Can be used to unfold all or some items at the start.
-If omitted, all rows would be folded.
-*/
+ * A pure function that gets the initial folding state of a row.
+ * Can be used to unfold all or some items at the start.
+ * If omitted, all rows would be folded.
+ */
 isFoldedByDefault?(item: TItem): boolean;
 ```
 
@@ -188,10 +188,10 @@ API documentation pattern:
 
 ```
 /**
-Pass true to [describe behavior when true].
-[If not 100% clear:] If false, [describe behavior when false]
+ * Pass true to [describe behavior when true].
+ * [If not 100% clear:] If false, [describe behavior when false]
 
-If omitted, [default behavior]
+ * If omitted, [default behavior]
 */
 ```
 
