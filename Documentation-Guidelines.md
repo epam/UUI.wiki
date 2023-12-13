@@ -226,4 +226,4 @@ isOpen?: boolean;
 * Default behavior described. E.g. 'If ommitted, ...'
 * Provide example on when this property can be useful, if it's not 100% clear. E.g. ```Can be used to add subtitles, avatars, etc. [link to example]```
 * Is there are good documentation to put link to? Either at UUI site, or some external. E.g. ```Flexbox flex-grow property [Flexbox Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/#aa-flex-grow)```
-* Is there are some non-obvious behavior, like special values, or relation to other props? E.g. 
+* Is there are some non-obvious behavior, like special values, or relation to other props?
