@@ -21,3 +21,19 @@ The task also gets here bypassing the column "In testing", if the tester cannot 
 After release, all tasks from the column **Ready to release** are closed with "_Released in ver. X.Y.Z_" comment and archived.
 
 ## Acceptance Criteria for Task (bug, feature, improvement)
+1. Task should be merged to the [Dev branch](https://uui-dev.epm-ppa.projects.epam.com/?theme=electric);
+2. If the task hasn't been completely implemented or if there are differences from the description → Add a comment directly to the task;
+3. If you have fixed a bug or added code that should be tested → Add tests;
+4. Check that the test suite has passed (yarn test), update the snapshots if necessary;
+5. If you make Api changes or add New Functionality → Add example(s) to the component _Documentation_ and update _Property Explorer_ page;
+6. Add a short description of your changes (fix, new functionality, etc.) to the [changelog.md](https://github.com/epam/UUI/blob/main/changelog.md).
+
+More details on developing and creating a PRs can be found [here](https://github.com/epam/UUI/blob/main/CONTRIBUTING.md#creating-a-pull-request).
+
+## Task Types
+At the moment we use three main types of issues: bugs, features, and improvements.
+
+### Bugs
+A software bug is an error, flaw or fault in the design, development, or operation of computer software that causes it to produce an incorrect or unexpected result, or to behave in unintended ways (from [Wikipedia](https://en.wikipedia.org/wiki/Software_bug)).
+
+We use the label _**bug**_ for this type of issues. Also we can add additional labels, e.g. RTE, Promo, Loveship, etc. More information on how to report a bug you can find [here]().
