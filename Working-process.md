@@ -62,4 +62,4 @@ There are two ways to move tasks around the board:
 ![image2023-1-26_11-39-3](https://github.com/epam/UUI/assets/57751283/ce22d7b1-5bab-43f8-a057-9dcafd83b2aa)
 
 #### Changing the type of a column inside a task
-![image2023-1-26_11-39-3](https://github.com/epam/UUI/assets/57751283/34e29882-6bf5-473f-b5d1-d29140eb909f)
+![2023-01-26_11h39_35](https://github.com/epam/UUI/assets/57751283/71cdd133-1355-4d2c-907f-268b0b503ab4)
