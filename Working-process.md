@@ -21,7 +21,7 @@ The task also gets here bypassing the column "In testing", if the tester cannot 
 After release, all tasks from the column **Ready to release** are closed with "_Released in ver. X.Y.Z_" comment and archived.
 
 ## Acceptance Criteria for Task (bug, feature, improvement)
-1. Task should be merged to the [Dev branch](https://uui-dev.epm-ppa.projects.epam.com/?theme=electric);
+1. Task should be merged to the [Dev branch](https://uui-dev.epm-ppa.projects.epam.com/?theme=electric) (need GlobalProtect);
 2. If the task hasn't been completely implemented or if there are differences from the description → Add a comment directly to the task;
 3. If you have fixed a bug or added code that should be tested → Add tests;
 4. Check that the test suite has passed (yarn test), update the snapshots if necessary;
