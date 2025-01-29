@@ -1,7 +1,7 @@
 ## Board
-For tracking our SDLC we use [Project board](https://github.com/orgs/epam/projects/14/views/1) in GitHub. We have 6 columns: Backlog, To Do, In progress, Design review, In testing and Ready to release.
+For tracking our SDLC we use [Project board](https://github.com/orgs/epam/projects/14/views/1) in GitHub. We have 7 columns: Backlog, To Do, In progress, Design review, In testing, Ready to release and Closed.
 
-<img width="1497" alt="Screenshot 2024-01-22 at 16 33 54" src="https://github.com/epam/UUI/assets/57751283/7c060daa-7625-4c8c-9db6-3d60eaa8d6e4">
+![Screenshot 2025-01-29 at 12 49 47](https://github.com/user-attachments/assets/976e0876-7c81-4245-ad0f-59e11eddcb07)
 
 **Backlog** column: all the created tasks that have the UUI project appear here. It happens automatically after creating a new task.
 
@@ -18,7 +18,7 @@ If the tester cannot check the task using the Black box method, developer moves 
 **Ready to release** column: when the task is verified, the tester moves it in this column.
 The task also gets here bypassing the column "In testing", if the tester cannot check it using the Black box method.
 
-After release, all tasks from the column **Ready to release** are closed with "_Released in ver. X.Y.Z_" comment and archived.
+**Closed** column: after the release, all tasks are moved to this column with "_Released in ver. X.Y.Z_" and closed.
 
 ## Acceptance Criteria for Task (bug, feature, improvement)
 1. Task should be merged to the [Dev branch](https://uui-dev.epm-ppa.projects.epam.com/?theme=electric) (need GlobalProtect);
