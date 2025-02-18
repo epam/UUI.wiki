@@ -30,6 +30,16 @@ The task also gets here bypassing the column "In testing", if the tester cannot 
 
 More details on developing and creating a PRs can be found [here](https://github.com/epam/UUI/blob/main/CONTRIBUTING.md#creating-a-pull-request).
 
+## Time Estimation
+We apply a balanced and flexible approach to estimation:
+
+* Every task must have a time estimate before moving to the "To Do" column.
+* Estimates are based on experience, task complexity, and potential risks.
+* If a task is too large or complex for accurate estimation, it should be broken down into smaller parts.
+* Estimates can be adjusted if new information arises during execution.
+* If the estimated time changes significantly, update it in the task description.
+* Regular review of past estimates helps improve planning accuracy.
+
 ## Task Types
 At the moment we use three main types of issues: bugs, features, and improvements.
 
