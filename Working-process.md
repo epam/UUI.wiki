@@ -39,6 +39,8 @@ We apply a balanced and flexible approach to estimation:
 * Estimates can be adjusted if new information arises during execution.
 * If the estimated time changes significantly, update it in the task description.
 * Regular review of past estimates helps improve planning accuracy.
+<img width="1012" alt="Screenshot 2025-02-19 at 14 35 19" src="https://github.com/user-attachments/assets/47ebcee2-1f2a-450a-80fd-183ff5204693" />
+<img width="271" alt="Screenshot 2025-02-19 at 14 34 29" src="https://github.com/user-attachments/assets/6de8577d-f03c-4c10-bae1-1db2a947b0fa" />
 
 ## Task Types
 At the moment we use three main types of issues: bugs, features, and improvements.
